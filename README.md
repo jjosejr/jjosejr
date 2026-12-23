@@ -3,7 +3,7 @@
 
 # 👨🏽‍💻 José Júnior
 
-### Desenvolvedor Web | Estudante de Análise e Desenvolvimento de Sistemas
+### Desenvolvedor Web
 
 <p>
   Transformando ideias em soluções através da tecnologia.
@@ -31,25 +31,29 @@ Gosto de aprender, experimentar e criar coisas novas, sempre seguindo minha curi
 
 <div align="center">
 
-
+### ✨
 
 *"Toda ideia começa em algum lugar. Toda criação nasce da curiosidade. As possibilidades são infinitas para quem nunca deixa de explorar, aprender e criar."*
 
 </div>
 
+---
+
+## 🛠️ Tecnologias e ferramentas
+
 <div align="center">
 
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+<img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
 &nbsp;&nbsp;
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+<img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
 &nbsp;&nbsp;
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+<img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
 &nbsp;&nbsp;
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+<img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
 &nbsp;&nbsp;
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
+<img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
 &nbsp;&nbsp;
-<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" />
+<img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" />
 
 </div>
 
@@ -59,7 +63,7 @@ Gosto de aprender, experimentar e criar coisas novas, sempre seguindo minha curi
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jjosejr&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jjosejr&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=pt-br" />
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjosejr&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 
@@ -71,6 +75,6 @@ Gosto de aprender, experimentar e criar coisas novas, sempre seguindo minha curi
 
 ### 💡 Sempre aprendendo. Sempre evoluindo.
 
-*Obrigado por visitar meu perfil!*
+Obrigado por visitar meu perfil! 👨🏽‍💻
 
 </div>
