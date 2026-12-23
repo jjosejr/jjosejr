@@ -92,4 +92,10 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjosejr&theme=highcontrast&layout=compact&custom_title=Tecnologias&langs_count=3" 
   />
           
-          
+<img 
+    align="left" 
+    alt="Ruby" 
+    title="Ruby"
+    width="28px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" />          
