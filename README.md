@@ -31,7 +31,7 @@ Gosto de aprender, experimentar e criar coisas novas, sempre seguindo minha curi
 
 <div align="center">
 
-### ✨ Um pensamento que me representa
+
 
 *"Toda ideia começa em algum lugar. Toda criação nasce da curiosidade. As possibilidades são infinitas para quem nunca deixa de explorar, aprender e criar."*
 
