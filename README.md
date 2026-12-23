@@ -1,101 +1,72 @@
-# 👨🏽‍💻 José Jr
 
-***`Desenvolvedor Web`***
+<div align="center">
 
-Olá, sou José Júnior, estudante de Análise e Desenvolvimento de Sistemas na Faculdade Estácio. Sou apaixonado por tecnologia e constantemente busco aprender e aplicar novos conhecimentos na área de desenvolvimento. Com um forte interesse por soluções inovadoras, estou em busca de expandir minha experiência em programação, desenvolvimento web e tecnologias emergentes. Acredito no poder da tecnologia para transformar o mundo e estou comprometido em crescer como profissional e contribuir para a evolução do setor.
+# 👨🏽‍💻 José Júnior
 
- <p align="left">
-        <a href="https://github.com/jjosejr?tab=repositories&sort=stargazers">
-            <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas" 
-            src="https://custom-icon-badges.demolab.com/github/stars/jjosejr?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-            />
-            </a>
-        <a href="https://github.com/jjosejr?tab=followers">
-            <img 
-            alt="Seguidores"
-            title="Me siga no Github"
-            src="https://custom-icon-badges.demolab.com/github/followers/jjosejr?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-            />
-    </a> 
-   </p>
+### Desenvolvedor Web | Estudante de Análise e Desenvolvimento de Sistemas
 
-   ---
+<p>
+  Transformando ideias em soluções através da tecnologia.
+</p>
 
-   ### 🤖 Linguagens e Tecnologias 
+<a href="https://github.com/jjosejr">
+  <img src="https://img.shields.io/badge/GitHub-jjosejr-181717?style=for-the-badge&logo=github" />
+</a>
 
+<a href="https://github.com/jjosejr?tab=followers">
+  <img src="https://img.shields.io/github/followers/jjosejr?style=for-the-badge&logo=github&label=Seguidores&color=236ad3" />
+</a>
 
-   <img 
-    align="left" 
-    alt="Java" 
-    title="Java"
-    width="50px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
+</div>
 
+---
 
-<img
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="28px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-            
+## 🚀 Sobre mim
 
-<img
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="28px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+Olá! Sou José Júnior, estudante de Análise e Desenvolvimento de Sistemas na Faculdade Estácio.
 
+Sou apaixonado por tecnologia e desenvolvimento de software. Estou sempre buscando novos conhecimentos, explorando ferramentas e desenvolvendo minhas habilidades para criar soluções eficientes e inovadoras.
 
+🎯 Meu objetivo é evoluir constantemente como desenvolvedor, aprimorando meus conhecimentos em programação e desenvolvimento web.
 
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="28px" 
-    style="padding-right: 10px;" 
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" />
+---
 
-<img 
-    align="left" 
-    alt="C" 
-    title="C"
-    width="28px" 
-    style="padding-right: 10px;" 
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />          
-        
+## 🛠️ Tecnologias e ferramentas
 
-<br/>
-<br/>
+<div align="center">
 
-### 📊 Estatísticas
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+&nbsp;&nbsp;
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+&nbsp;&nbsp;
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+&nbsp;&nbsp;
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+&nbsp;&nbsp;
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
+&nbsp;&nbsp;
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" />
 
-<img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=jjosejr&show_icons=true&theme=highcontrast&include_all_commits=true&locale=pt-br" 
-  />
+</div>
 
-<img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="100" 
-    style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjosejr&theme=highcontrast&layout=compact&custom_title=Tecnologias&langs_count=3" 
-  />
-          
-<img 
-    align="left" 
-    alt="Ruby" 
-    title="Ruby"
-    width="28px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" />          
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jjosejr&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjosejr&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Sempre aprendendo. Sempre evoluindo.
+
+*Obrigado por visitar meu perfil!*
+
+</div>
