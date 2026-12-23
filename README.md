@@ -23,11 +23,11 @@
 
 ## 🚀 Sobre mim
 
-Olá! Sou José Júnior, estudante de Análise e Desenvolvimento de Sistemas na Faculdade Estácio.
+Sou apaixonado por tecnologia, inovação e pela liberdade de criar. Gosto de explorar novas ferramentas, conhecer diferentes linguagens de programação e transformar ideias em projetos, muitas vezes simplesmente porque tive vontade de experimentar algo novo.
 
-Sou apaixonado por tecnologia e desenvolvimento de software. Estou sempre buscando novos conhecimentos, explorando ferramentas e desenvolvendo minhas habilidades para criar soluções eficientes e inovadoras.
+Acredito que criar é uma das melhores formas de aprender. Seja desenvolvendo algo útil, resolvendo um problema ou dando vida a uma ideia que surgiu do nada, estou sempre buscando novos desafios e possibilidades.
 
-🎯 Meu objetivo é evoluir constantemente como desenvolvedor, aprimorando meus conhecimentos em programação e desenvolvimento web.
+Gosto de aprender, experimentar e criar coisas novas, sempre seguindo minha curiosidade.
 
 ---
 
